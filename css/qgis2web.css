@@ -1,0 +1,96 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+  background: #aadaff;
+}
+
+/* qgis2web-style popup */
+.leaflet-popup-content {
+  margin: 10px 14px;
+  line-height: 1.35;
+  font-size: 13px;
+  min-width: 180px;
+}
+.leaflet-popup-content .popup-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #0b3d91;
+  border-bottom: 1px solid #dadfe3;
+  padding-bottom: 4px;
+  margin-bottom: 6px;
+}
+.leaflet-popup-content table {
+  border-collapse: collapse;
+}
+.leaflet-popup-content td.th {
+  color: #555;
+  padding-right: 10px;
+  vertical-align: top;
+  white-space: nowrap;
+}
+.leaflet-popup-content td.val {
+  color: #111;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Legend styling */
+.info.legend {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 10px 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.info.legend h4 {
+  margin: 0 0 6px 0;
+  font-size: 13px;
+  color: #0b3d91;
+}
+.info.legend .swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+  border: 1px solid #143f8c;
+  background: rgba(30, 100, 200, 0.45);
+}
+.info.legend .scale-row {
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+}
+.info.legend .scale-row span.s {
+  display: inline-block;
+  width: 18px;
+  height: 10px;
+  margin-right: 5px;
+  border: 1px solid #333;
+}
+.info.legend .scale-label {
+  color: #222;
+}
+
+/* Loading indicator */
+#loading {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  pointer-events: none;
+}
+#loading.hidden { display: none; }
